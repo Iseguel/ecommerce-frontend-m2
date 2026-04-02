@@ -1,4 +1,21 @@
 
+/* ============================================
+   PALETA: SOLARIZED DARK
+   Base03  #002b36  |  Base02  #073642
+   Base01  #586e75  |  Base00  #657b83
+   Base0   #839496  |  Base1   #93a1a1
+   Yellow  #b58900  |  Orange  #cb4b16
+   Red     #dc322f  |  Magenta #d33682
+   Violet  #6c71c4  |  Blue    #268bd2
+   Cyan    #2aa198  |  Green   #859900
+   ============================================ */
+
+/* ---- Reset & Base ---- */
+body {
+  background-color: #002b36;
+  color: #839496;
+}
+
 /* ---- Esquinas redondeadas globales ---- */
 .card,
 .btn,
@@ -15,24 +32,34 @@ textarea.form-control,
   border-radius: 12px 12px 0 0 !important;
 }
 
-/* ---- color Navbar ---- */
+/* ---- Navbar ---- */
 #navbar-main {
-  background-color: #212529;
+  background-color: #00141d;
+  border-bottom: 1px solid #073642;
+}
+
+#navbar-main .navbar-brand {
+  color: #2aa198 !important;
 }
 
 #navbar-main .nav-link {
-  color: #ffffff !important;
+  color: #93a1a1 !important;
   text-decoration: none;
+  transition: color 0.2s;
 }
 
 #navbar-main .nav-link:hover,
 #navbar-main .nav-link:focus {
-  color: #ffffffcc !important;
+  color: #eee8d5 !important;
   text-decoration: none;
 }
 
+#navbar-main .nav-link.active {
+  color: #eee8d5 !important;
+}
+
 #cart-badge {
-  background-color: #dc3545;
+  background-color: #cb4b16;
   font-size: 0.7rem;
   display: none;
 }
@@ -41,52 +68,124 @@ textarea.form-control,
 #hero-section {
   padding-top: 100px;
   padding-bottom: 50px;
-  background-color: #f8f9fa;
+  background-color: #073642;
+}
+
+#hero-section h1 {
+  color: #eee8d5;
+}
+
+#hero-section .lead {
+  color: #93a1a1;
 }
 
 .brand-highlight {
-  color: #0d6efd;
+  color: #2aa198;
 }
 
 /* ---- Secciones ---- */
 .section-title {
   margin-bottom: 30px;
   padding-top: 20px;
+  color: #eee8d5;
 }
 
 #products-section {
   padding-top: 40px;
   padding-bottom: 40px;
+  background-color: #002b36;
 }
 
 #contacto-section {
   padding-top: 40px;
   padding-bottom: 40px;
-  background-color: #f8f9fa;
+  background-color: #073642;
 }
 
-/* ---- tarjetas productos ---- */
+/* ---- Tarjetas de productos ---- */
 .card {
-  border: 1px solid #dee2e6;
-  transition: transform 0.2s;
+  border: 1px solid #586e75;
+  background-color: #073642;
+  transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.card .card-title {
+  color: #eee8d5;
+}
+
+.card .card-text {
+  color: #839496;
 }
 
 .card-img-top {
   height: 200px;
   object-fit: contain;
   padding: 15px;
-  background-color: #f8f9fa;
+  background-color: #002b36;
 }
 
 .product-price {
   font-size: 1.25rem;
   font-weight: bold;
-  color: #198754;
+  color: #859900;
+}
+
+/* ---- Botones (override Bootstrap) ---- */
+.btn-primary {
+  background-color: #268bd2 !important;
+  border-color: #268bd2 !important;
+  color: #fdf6e3 !important;
+}
+
+.btn-primary:hover {
+  background-color: #1a6fa8 !important;
+  border-color: #1a6fa8 !important;
+}
+
+.btn-outline-primary {
+  color: #268bd2 !important;
+  border-color: #268bd2 !important;
+  background-color: transparent !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: #268bd2 !important;
+  color: #fdf6e3 !important;
+}
+
+.btn-danger {
+  background-color: #dc322f !important;
+  border-color: #dc322f !important;
+}
+
+.btn-danger:hover {
+  background-color: #b5291f !important;
+  border-color: #b5291f !important;
+}
+
+/* ---- Formularios ---- */
+.form-control {
+  background-color: #073642 !important;
+  border-color: #586e75 !important;
+  color: #93a1a1 !important;
+}
+
+.form-control::placeholder {
+  color: #586e75 !important;
+}
+
+.form-control:focus {
+  border-color: #268bd2 !important;
+  box-shadow: 0 0 0 0.2rem rgba(38, 139, 210, 0.25) !important;
+}
+
+.form-label {
+  color: #93a1a1;
 }
 
 /* ---- Detalle del producto ---- */
@@ -98,7 +197,7 @@ textarea.form-control,
 .product-price-detail {
   font-size: 1.5rem;
   font-weight: bold;
-  color: #198754;
+  color: #859900;
 }
 
 /* ---- Carrito ---- */
@@ -113,13 +212,23 @@ textarea.form-control,
   object-fit: contain;
 }
 
+/* Tabla del carrito */
+.table {
+  color: #839496;
+  border-color: #586e75;
+}
+
+.table thead {
+  color: #eee8d5;
+}
+
 /* ---- Alerta de producto agregado ---- */
 .alert-carrito {
   position: fixed;
   top: 80px;
   right: 20px;
-  background-color: #198754;
-  color: white;
+  background-color: #859900;
+  color: #fdf6e3;
   padding: 12px 24px;
   border-radius: 6px;
   z-index: 9999;
@@ -133,30 +242,32 @@ textarea.form-control,
 
 /* ---- Footer ---- */
 #main-footer {
-  background-color: #212529;
-  color: #adb5bd;
+  background-color: #073642;
+  color: #839496;
   padding-top: 40px;
   padding-bottom: 20px;
   margin-top: 40px;
+  border-top: 1px solid #586e75;
 }
 
 #main-footer h5 {
-  color: white;
+  color: #2aa198;
 }
 
 #main-footer hr {
-  border-color: #495057;
+  border-color: #586e75;
 }
 
 .social-links a {
-  color: #adb5bd;
+  color: #839496;
   font-size: 1.5rem;
   margin-right: 15px;
   text-decoration: none;
+  transition: color 0.2s;
 }
 
 .social-links a:hover {
-  color: white;
+  color: #2aa198;
 }
 
 /* ---- Responsive ---- */
