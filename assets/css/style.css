@@ -1,8 +1,34 @@
 
+/* ---- Esquinas redondeadas globales ---- */
+.card,
+.btn,
+.form-control,
+textarea.form-control,
+.badge,
+.alert,
+.alert-carrito,
+.navbar {
+  border-radius: 12px !important;
+}
+
+.card .card-img-top {
+  border-radius: 12px 12px 0 0 !important;
+}
 
 /* ---- color Navbar ---- */
 #navbar-main {
   background-color: #212529;
+}
+
+#navbar-main .nav-link {
+  color: #ffffff !important;
+  text-decoration: none;
+}
+
+#navbar-main .nav-link:hover,
+#navbar-main .nav-link:focus {
+  color: #ffffffcc !important;
+  text-decoration: none;
 }
 
 #cart-badge {
