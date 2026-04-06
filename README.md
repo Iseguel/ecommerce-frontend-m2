@@ -1,6 +1,4 @@
-========================================================================
-3D STORE
-========================================================================
+# 3D STORE
 
 ## DESCRIPCIÓN:
 
@@ -19,21 +17,21 @@ funcional en localStorage, y formulario de contacto.
 
 ## ESTRUCTURA DEL PROYECTO:
 
+```
 ecommerce-frontend-m2/
-├── index.html -> Página principal (hero + catálogo + contacto)
-├── detalle.html -> Página de detalle de producto
-├── carrito.html -> Página del carrito de compras
-├── README.txt -> Este archivo
+├── index.html      -> Página principal (hero + catálogo + contacto)
+├── detalle.html    -> Página de detalle de producto
+├── carrito.html    -> Página del carrito de compras
+├── README.md       -> Este archivo
 └── assets/
-├── css/
-│ └── style.css -> Estilos personalizados del proyecto
-├── js/
-│ └── script.js -> Lógica del carrito y funcionalidades
-└── img/ -> Imágenes de los productos (Box_01 a Box_04)
+    ├── css/
+    │   └── style.css   -> Estilos personalizados del proyecto
+    ├── js/
+    │   └── script.js   -> Lógica del carrito y funcionalidades
+    └── img/            -> Imágenes de los productos (Box_01 a Box_04)
+```
 
 ## AUTOR:
 
 Desarrollado por Ismael Seguel
 Fecha: Abril, 2026
-
-========================================================================
